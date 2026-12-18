@@ -350,13 +350,14 @@ flutter test
 
 ## 14. Screenshots
 
-> Add screenshots from an emulator or physical device run before final submission:
 
 | Screen | Preview |
 |---|---|
-| Login & Registration | `docs/screenshots/login.png` |
+| Login | `docs/screenshots/login.png` |
+| Register | `docs/screenshots/register.png` |
 | Dashboard Overview | `docs/screenshots/dashboard.png` |
 | Task List & Filters | `docs/screenshots/tasks.png` |
 | Create / Edit Task | `docs/screenshots/create_task.png` |
 | Task Detail View | `docs/screenshots/task_detail.png` |
-| Profile & Change Password | `docs/screenshots/profile.png` |
+| Profile | `docs/screenshots/profile.png` |
+| Change Password | `docs/screenshots/change_password.png` |

@@ -19,9 +19,9 @@ afterAll(async () => {
 
 describe('Authentication API', () => {
   const validUser = {
-    name: 'Alice Johnson',
-    email: '  Alice.Johnson@Example.COM ',
-    password: 'StrongPassword123!',
+    name: 'Alex Morgan',
+    email: '  alex@gmail.com ',
+    password: 'alex@1234',
   };
 
   it('registers a user, normalizes email, returns JWT, and never exposes passwordHash', async () => {
